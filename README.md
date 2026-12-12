@@ -1,5 +1,7 @@
 # BIGGAS Service Hub — Customer Service & Field Operations Prototype
 
+> 🌐 **Live Prototype (Vercel):** https://biggas-technology.vercel.app — เข้าใช้งานได้ทันทีด้วยปุ่ม 1-Click Test (Prototype Demo Accounts) หรือโหมดผู้เยี่ยมชม (Guest Mode)
+
 Prototype Web Application สำหรับ **บริษัท บิ๊กแก๊ส เทคโนโลยี จำกัด (`biggas.co.th`)** ออกแบบตาม Business Process Flow, Customer Journey, และ Brand Identity (`Mitr` + `Roboto`, โทนสี `#FFC811` / `#006D28` / `#1D3C85` / `#16191D`) รองรับการใช้งานแบบ Responsive ทั้งบนคอมพิวเตอร์ แท็บเล็ต และมือถือ
 
 ## วิธีรันโปรเจกต์
